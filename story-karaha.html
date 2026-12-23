@@ -5,6 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Karaha's Story - Cars4Work</title>
   <meta name="description" content="Karaha's story: Time Given Back. How reliable transportation helped Karaha be there for his family when they needed him most.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Open+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
@@ -14,13 +17,18 @@
       <a href="index.html" class="logo">
         <img src="images/logo.png" alt="Cars4Work - Making Jobs Accessible">
       </a>
-      <button class="menu-toggle" aria-label="Toggle menu">&#9776;</button>
+      <button class="menu-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
       <nav>
         <ul>
           <li><a href="index.html#about">About</a></li>
-          <li><a href="index.html#collaborators">Collaborators</a></li>
-          <li><a href="donate.html">Donate a Vehicle</a></li>
-          <li><a href="contact.html">Contact</a></li>
+          <li class="has-dropdown">
+            <button type="button" class="dropdown-toggle" aria-expanded="false" aria-controls="donate-menu">Donate</button>
+            <ul class="dropdown" id="donate-menu">
+              <li><a href="donate.html">Donate a Vehicle</a></li>
+              <li><a href="index.html#donate">Make a Financial Gift</a></li>
+            </ul>
+          </li>
+          <li><a href="contact.html">Contact Us</a></li>
         </ul>
       </nav>
     </div>
@@ -68,6 +76,8 @@
             <li><a href="index.html#about">About</a></li>
             <li><a href="index.html#collaborators">Collaborators</a></li>
             <li><a href="donate.html">Donate a Vehicle</a></li>
+            <li><a href="index.html#donate">Make a Financial Gift</a></li>
+            <li><a href="contact.html#partner">Partner With Us</a></li>
             <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
@@ -80,6 +90,13 @@
             <li><a href="https://www.daytoncollaboratory.org" target="_blank">The Collaboratory</a></li>
           </ul>
         </div>
+        <div class="footer-section">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:connect@impactgarage.org">connect@impactgarage.org</a></li>
+            <li><a href="tel:+19377598631">(937) 759-8631</a></li>
+          </ul>
+        </div>
       </div>
 
       <div class="footer-bottom">
@@ -88,15 +105,6 @@
     </div>
   </footer>
 
-  <script>
-    document.querySelector('.menu-toggle').addEventListener('click', function() {
-      document.querySelector('nav ul').classList.toggle('active');
-    });
-    document.querySelectorAll('nav a').forEach(link => {
-      link.addEventListener('click', () => {
-        document.querySelector('nav ul').classList.remove('active');
-      });
-    });
-  </script>
+  <script src="js/nav.js"></script>
 </body>
 </html>
