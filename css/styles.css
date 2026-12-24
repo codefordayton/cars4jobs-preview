@@ -212,6 +212,24 @@ section.hero {
   opacity: 0.95;
 }
 
+/* Referral-partner notice (homepage hero and Partner With Us page) */
+.notice,
+.hero .notice {
+  max-width: 640px;
+  margin: 2.5rem auto 0;
+  padding: 1rem 1.25rem;
+  border: 2px solid var(--peach);
+  border-radius: 4px;
+  font-size: 1rem;
+  font-weight: 600;
+  opacity: 1;
+}
+
+.form-intro .notice {
+  margin-top: 1.5rem;
+  background: var(--white);
+}
+
 .hero-buttons {
   display: flex;
   gap: 1rem;
@@ -439,20 +457,6 @@ section.hero {
   gap: 0.5rem;
   margin-top: 1rem;
   color: var(--gray);
-}
-
-/* Contact details */
-.contact-card {
-  background: var(--white);
-  padding: 1.5rem 2rem;
-  border-radius: 8px;
-  border-left: 4px solid var(--green);
-  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
-  font-size: 1.1rem;
-}
-
-.contact-card p:last-child {
-  margin-bottom: 0;
 }
 
 /* Forms */
